@@ -1,0 +1,19 @@
+GitHub Pages-এ আপলোড করার নিয়ম:
+
+1) GitHub.com খুলুন এবং লগইন করুন।
+2) New Repository তৈরি করুন। Repository name দিন: d1study-reviews
+3) Public রাখুন। Create repository চাপুন।
+4) Upload files চাপুন।
+5) এই ফোল্ডারের index.html এবং blogger-iframe-code.html আপলোড করুন।
+6) Commit changes চাপুন।
+7) Repository Settings > Pages এ যান।
+8) Source: Deploy from a branch নির্বাচন করুন।
+9) Branch: main এবং folder: /root নির্বাচন করে Save চাপুন।
+10) 1–5 মিনিট অপেক্ষা করুন।
+11) আপনার লিংক হবে:
+   https://YOUR_GITHUB_USERNAME.github.io/d1study-reviews/
+
+Blogger-এ বসাতে:
+- blogger-iframe-code.html ফাইল খুলুন।
+- YOUR_GITHUB_USERNAME এর জায়গায় আপনার GitHub username দিন।
+- Blogger Page/Post > HTML view এ কোড paste করুন।
